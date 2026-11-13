@@ -101,13 +101,17 @@ class Event(threading.Thread):
                 self.game_utils.reset_idle_count()
                 continue
 
-            position = (self.__gui.find_game_img(self.__gui.templates["IMAGE_EVENT_LOCKED"], part=1, pos1=(_displayChat+505, 560), pos2=(_displayChat+980, 625), threshold=0.84)) or (
-                        self.__gui.find_game_img(self.__gui.templates["IMAGE_EVENT_LOCKED2"], part=1, pos1=(_displayChat+505, 560), pos2=(_displayChat+980, 625)))
-            if position != False:
+            # Start Challenge: Check IMAGE_EVENT_START button directly or locked lineup
+            pos_start = self.__gui.find_game_img(self.__gui.templates["IMAGE_EVENT_START"], part=1, pos1=(_displayChat+900, 500), pos2=(_displayChat+1120, 635), threshold=0.88)
+            pos_locked = (self.__gui.find_game_img(self.__gui.templates["IMAGE_EVENT_LOCKED"], part=1, pos1=(_displayChat+505, 560), pos2=(_displayChat+980, 625), threshold=0.84)) or (
+                          self.__gui.find_game_img(self.__gui.templates["IMAGE_EVENT_LOCKED2"], part=1, pos1=(_displayChat+505, 560), pos2=(_displayChat+980, 625)))
+            
+            if pos_start != False or pos_locked != False:
                 logging.info('Start Challenge!')
-                self.__gui.mouse_click_bg(pos=(_displayChat+1009, 529), pos_end=(_displayChat+1079, 581))
+                click_target = pos_start if pos_start != False else (_displayChat+1009, 529)
+                self.__gui.mouse_click_bg(click_target)
                 self.game_utils.reset_idle_count()
-                time.sleep(1)
+                time.sleep(1.5)
                 continue
 
             if _cAttackRealm >= 12:
@@ -130,7 +134,7 @@ class Event(threading.Thread):
                 self.__gui.find_game_img(self.__gui.templates["IMAGE_FINISHED1S1"], part=1, pos1=(_displayChat+326, 119), pos2=(_displayChat+434, 215)) != False) or (
                 self.__gui.find_game_img(self.__gui.templates["IMAGE_FINISHED1S3"], part=1, pos1=(_displayChat+50, 550), pos2=(_displayChat+450, 610)) != False) or (
                 self.__gui.find_game_img(self.__gui.templates["IMAGE_FINISHED2"], part=1, pos1=(_displayChat+513, 444), pos2=(_displayChat+559, 477)) != False) or (
-                self.__gui.find_game_img(self.__gui.templates["IMAGE_EVENT_REWARD"], part=1, pos1=(_displayChat+252, 155), pos2=(_displayChat+330, 300)) != False):
+                self.__gui.find_game_img(self.__gui.templates["IMAGE_EVENT_REWARD"], part=1, pos1=(_displayChat+400, 140), pos2=(_displayChat+750, 260), threshold=0.88) != False):
                 logging.info("Battle End, Victory!")
                 _cAttackRealm=0
                 self.game_utils.reset_idle_count()
@@ -139,7 +143,9 @@ class Event(threading.Thread):
                     if self.__gui.find_game_img(self.__gui.templates["IMAGE_COOP2_SEAL"], part=1, pos1=(_displayChat+455, 135), pos2=(_displayChat+495, 175)) or (_displayChat == 0 and self.__gui.find_game_img(self.__gui.templates["IMAGE_CHATDETECT"])) or self.__gui.find_game_img(self.__gui.templates["IMAGE_CHATSTICKER"], part=1, pos1=(_displayChat+560, 300), pos2=(_displayChat+607, 397)):
                         self.game_utils.detectAssistance()
 
-                    if (self.__gui.find_game_img(self.__gui.templates["IMAGE_EVENT_LOCKED"], part=1, pos1=(_displayChat+505, 560), pos2=(_displayChat+980, 625), threshold=0.84)) or (
+                    # Check if already returned to event lobby
+                    if (self.__gui.find_game_img(self.__gui.templates["IMAGE_EVENT_START"], part=1, pos1=(_displayChat+900, 500), pos2=(_displayChat+1120, 635), threshold=0.88)) or (
+                        self.__gui.find_game_img(self.__gui.templates["IMAGE_EVENT_LOCKED"], part=1, pos1=(_displayChat+505, 560), pos2=(_displayChat+980, 625), threshold=0.84)) or (
                         self.__gui.find_game_img(self.__gui.templates["IMAGE_EVENT_LOCKED2"], part=1, pos1=(_displayChat+505, 560), pos2=(_displayChat+980, 625), threshold=0.84)) or (
                         self.__gui.find_game_img(self.__gui.templates["IMAGE_EVENT_LOCK"], part=1, pos1=(_displayChat+505, 560), pos2=(_displayChat+980, 625), threshold=0.84)) or (
                         self.__gui.find_game_img(self.__gui.templates["IMAGE_EVENT_LOCK2"], part=1, pos1=(_displayChat+505, 560), pos2=(_displayChat+980, 625), threshold=0.84)):
