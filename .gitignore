@@ -1,0 +1,21 @@
+# Build & Distribution outputs
+dist/
+build/
+bin/
+obj/
+*.spec
+*.pyc
+__pycache__/
+
+# Logs and runtime helpers
+*.log
+runprocess/temp*.txt
+runprocess/wanted*.txt
+screenshots/
+คนเหลี่ยมๆ/
+current_state/
+
+# IDE & User files
+.vs/
+*.user
+*.suo

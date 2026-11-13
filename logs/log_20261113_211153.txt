@@ -1,0 +1,338 @@
+[21:11:53] DEBUG [runprocess | 158]: HWID: [陰陽師Onmyoji], GameMode: [SingleExplore], Server: [GB], Total Rounds: [5]
+[21:11:53] INFO [GameControl | 139]: Event template loaded (GRAY): 37 templates
+[21:11:53] INFO [GameControl | 139]: Event template loaded (COLOR): 0 templates
+[21:11:55] INFO [SingleExplore | 378]: 
+
+==================Starting a new round==================
+[21:11:56] DEBUG [GameControl | 419]: F.: "IMAGE_FINISHED2" value: 0.9222, (31.62 ms)
+[21:11:57] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (40.17 ms)
+[21:11:57] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9794, (30.72 ms)
+[21:11:57] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (38.52 ms)
+[21:11:57] INFO [SingleExplore | 260]: Start fighting..
+[21:11:59] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9794, (30.76 ms)
+[21:11:59] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (38.88 ms)
+[21:11:59] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9794, (31.65 ms)
+[21:11:59] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (39.31 ms)
+[21:11:59] INFO [SingleExplore | 260]: Start fighting..
+[21:12:07] DEBUG [GameControl | 419]: F.: "IMAGE_FINISHED1S3" value: 0.9904, (31.18 ms)
+[21:12:07] INFO [SingleExplore | 303]: Battle End, Victory!
+[21:12:10] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9794, (30.86 ms)
+[21:12:11] INFO [SingleExplore | 341]: Mob battle cleared, continuing explore chapter...
+[21:12:12] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9794, (31.23 ms)
+[21:12:12] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (38.75 ms)
+[21:12:12] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9794, (30.85 ms)
+[21:12:13] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (39.08 ms)
+[21:12:13] INFO [SingleExplore | 260]: Start fighting..
+[21:12:21] DEBUG [GameControl | 419]: F.: "IMAGE_FINISHED1S3" value: 0.9904, (31.22 ms)
+[21:12:21] INFO [SingleExplore | 303]: Battle End, Victory!
+[21:12:24] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9794, (31.21 ms)
+[21:12:25] INFO [SingleExplore | 341]: Mob battle cleared, continuing explore chapter...
+[21:12:27] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9794, (30.94 ms)
+[21:12:27] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (39.12 ms)
+[21:12:27] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9794, (31.02 ms)
+[21:12:27] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (39.48 ms)
+[21:12:27] INFO [SingleExplore | 260]: Start fighting..
+[21:12:35] DEBUG [GameControl | 419]: F.: "IMAGE_FINISHED1S3" value: 0.9904, (31.71 ms)
+[21:12:35] INFO [SingleExplore | 303]: Battle End, Victory!
+[21:12:39] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9794, (30.78 ms)
+[21:12:40] INFO [SingleExplore | 341]: Mob battle cleared, continuing explore chapter...
+[21:12:41] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9794, (30.79 ms)
+[21:12:41] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (39.38 ms)
+[21:12:41] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9794, (30.97 ms)
+[21:12:41] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (39.44 ms)
+[21:12:41] INFO [SingleExplore | 260]: Start fighting..
+[21:12:50] DEBUG [GameControl | 419]: F.: "IMAGE_FINISHED1S3" value: 0.9904, (31.07 ms)
+[21:12:50] INFO [SingleExplore | 303]: Battle End, Victory!
+[21:12:52] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9794, (31.19 ms)
+[21:12:53] INFO [SingleExplore | 341]: Mob battle cleared, continuing explore chapter...
+[21:12:55] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9794, (30.81 ms)
+[21:12:55] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (39.25 ms)
+[21:12:55] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9794, (31.04 ms)
+[21:12:55] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (39.24 ms)
+[21:12:55] INFO [SingleExplore | 260]: Start fighting..
+[21:13:03] DEBUG [GameControl | 419]: F.: "IMAGE_FINISHED1S3" value: 0.9904, (31.12 ms)
+[21:13:03] INFO [SingleExplore | 303]: Battle End, Victory!
+[21:13:07] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9794, (31.36 ms)
+[21:13:08] INFO [SingleExplore | 341]: Mob battle cleared, continuing explore chapter...
+[21:13:09] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9750, (31.02 ms)
+[21:13:09] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9750, (31.27 ms)
+[21:13:09] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.9338, (39.52 ms)
+[21:13:09] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.9338, (39.63 ms)
+[21:13:09] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.9338, (39.06 ms)
+[21:13:09] INFO [SingleExplore | 250]: BOSS Found! Start fighting..
+[21:13:17] DEBUG [GameControl | 419]: F.: "IMAGE_FINISHED1S3" value: 0.9904, (31.44 ms)
+[21:13:17] INFO [SingleExplore | 303]: Battle End, Victory!
+[21:13:21] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9870, (31.14 ms)
+[21:13:22] INFO [SingleExplore | 321]: Boss defeated! Chapter cleared. Collecting reward pouch (เป๋าปลิว)...
+[21:13:24] INFO [SingleExplore | 336]: Chapter finished! Exiting for next round...
+[21:13:25] INFO [SingleExplore | 104]: Already outside exploration chapter. Skipping ESC.
+[21:13:25] INFO [SingleExplore | 383]: completed 1, remaining 4 round
+[21:13:27] INFO [SingleExplore | 378]: 
+
+==================Starting a new round==================
+[21:13:28] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_LIST_CHAPTER" value: 0.9989, (32.75 ms)
+[21:13:28] INFO [SingleExplore | 188]: Entering last chapter.... 
+[21:13:29] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_NEWSTART" value: 1.0000, (32.07 ms)
+[21:13:29] INFO [SingleExplore | 220]: Enter Explore!
+[21:13:32] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9912, (31.34 ms)
+[21:13:33] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (38.92 ms)
+[21:13:33] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9912, (30.91 ms)
+[21:13:33] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (39.25 ms)
+[21:13:33] INFO [SingleExplore | 260]: Start fighting..
+[21:13:41] DEBUG [GameControl | 419]: F.: "IMAGE_FINISHED1S3" value: 0.9904, (31.45 ms)
+[21:13:41] INFO [SingleExplore | 303]: Battle End, Victory!
+[21:13:44] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9912, (31.29 ms)
+[21:13:45] INFO [SingleExplore | 341]: Mob battle cleared, continuing explore chapter...
+[21:13:46] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9912, (31.08 ms)
+[21:13:46] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (39.01 ms)
+[21:13:46] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9912, (31.07 ms)
+[21:13:46] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (39.24 ms)
+[21:13:46] INFO [SingleExplore | 260]: Start fighting..
+[21:13:54] DEBUG [GameControl | 419]: F.: "IMAGE_FINISHED1S3" value: 0.9904, (31.21 ms)
+[21:13:54] INFO [SingleExplore | 303]: Battle End, Victory!
+[21:13:58] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9912, (31.20 ms)
+[21:13:59] INFO [SingleExplore | 341]: Mob battle cleared, continuing explore chapter...
+[21:14:00] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9912, (31.19 ms)
+[21:14:00] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (38.74 ms)
+[21:14:00] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9912, (30.99 ms)
+[21:14:01] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (38.96 ms)
+[21:14:01] INFO [SingleExplore | 260]: Start fighting..
+[21:14:09] DEBUG [GameControl | 419]: F.: "IMAGE_FINISHED1S3" value: 0.9904, (31.34 ms)
+[21:14:09] INFO [SingleExplore | 303]: Battle End, Victory!
+[21:14:12] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9912, (31.30 ms)
+[21:14:13] INFO [SingleExplore | 341]: Mob battle cleared, continuing explore chapter...
+[21:14:15] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9912, (31.33 ms)
+[21:14:15] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9912, (31.02 ms)
+[21:14:16] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (38.98 ms)
+[21:14:16] INFO [SingleExplore | 260]: Start fighting..
+[21:14:24] DEBUG [GameControl | 419]: F.: "IMAGE_FINISHED1S3" value: 0.9904, (31.76 ms)
+[21:14:24] INFO [SingleExplore | 303]: Battle End, Victory!
+[21:14:27] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9840, (31.31 ms)
+[21:14:28] INFO [SingleExplore | 341]: Mob battle cleared, continuing explore chapter...
+[21:14:30] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9840, (31.18 ms)
+[21:14:30] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (39.12 ms)
+[21:14:30] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9840, (31.16 ms)
+[21:14:30] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (38.57 ms)
+[21:14:30] INFO [SingleExplore | 260]: Start fighting..
+[21:14:38] DEBUG [GameControl | 419]: F.: "IMAGE_FINISHED1S3" value: 0.9904, (31.54 ms)
+[21:14:38] INFO [SingleExplore | 303]: Battle End, Victory!
+[21:14:42] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9840, (31.20 ms)
+[21:14:43] INFO [SingleExplore | 341]: Mob battle cleared, continuing explore chapter...
+[21:14:44] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9840, (31.06 ms)
+[21:14:44] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (38.74 ms)
+[21:14:44] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9840, (30.79 ms)
+[21:14:45] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (39.48 ms)
+[21:14:45] INFO [SingleExplore | 260]: Start fighting..
+[21:14:53] DEBUG [GameControl | 419]: F.: "IMAGE_FINISHED1S3" value: 0.9903, (31.44 ms)
+[21:14:53] INFO [SingleExplore | 303]: Battle End, Victory!
+[21:14:56] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9840, (31.23 ms)
+[21:14:57] INFO [SingleExplore | 341]: Mob battle cleared, continuing explore chapter...
+[21:14:59] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9840, (31.19 ms)
+[21:14:59] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9840, (31.07 ms)
+[21:15:00] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (38.85 ms)
+[21:15:00] INFO [SingleExplore | 260]: Start fighting..
+[21:15:08] DEBUG [GameControl | 419]: F.: "IMAGE_FINISHED1S3" value: 0.9904, (31.55 ms)
+[21:15:08] INFO [SingleExplore | 303]: Battle End, Victory!
+[21:15:11] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9400, (31.50 ms)
+[21:15:12] INFO [SingleExplore | 341]: Mob battle cleared, continuing explore chapter...
+[21:15:13] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9750, (31.22 ms)
+[21:15:13] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9750, (31.04 ms)
+[21:15:13] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.9338, (39.38 ms)
+[21:15:13] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.9338, (39.74 ms)
+[21:15:13] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.9338, (40.18 ms)
+[21:15:13] INFO [SingleExplore | 250]: BOSS Found! Start fighting..
+[21:15:23] DEBUG [GameControl | 419]: F.: "IMAGE_FINISHED1" value: 0.9656, (31.62 ms)
+[21:15:23] INFO [SingleExplore | 303]: Battle End, Victory!
+[21:15:25] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9870, (31.26 ms)
+[21:15:26] INFO [SingleExplore | 321]: Boss defeated! Chapter cleared. Collecting reward pouch (เป๋าปลิว)...
+[21:15:28] INFO [SingleExplore | 336]: Chapter finished! Exiting for next round...
+[21:15:30] INFO [SingleExplore | 104]: Already outside exploration chapter. Skipping ESC.
+[21:15:30] INFO [SingleExplore | 383]: completed 2, remaining 3 round
+[21:15:32] INFO [SingleExplore | 378]: 
+
+==================Starting a new round==================
+[21:15:32] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_LIST_CHAPTER" value: 0.9989, (32.40 ms)
+[21:15:32] INFO [SingleExplore | 188]: Entering last chapter.... 
+[21:15:34] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_NEWSTART" value: 1.0000, (33.12 ms)
+[21:15:34] INFO [SingleExplore | 220]: Enter Explore!
+[21:15:37] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_NEWSTART" value: 1.0000, (31.97 ms)
+[21:15:37] INFO [SingleExplore | 220]: Enter Explore!
+[21:15:40] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9916, (31.30 ms)
+[21:15:40] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (39.37 ms)
+[21:15:40] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9916, (31.20 ms)
+[21:15:40] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (39.03 ms)
+[21:15:40] INFO [SingleExplore | 260]: Start fighting..
+[21:15:48] DEBUG [GameControl | 419]: F.: "IMAGE_FINISHED1S3" value: 0.9904, (31.37 ms)
+[21:15:48] INFO [SingleExplore | 303]: Battle End, Victory!
+[21:15:52] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9916, (30.91 ms)
+[21:15:53] INFO [SingleExplore | 341]: Mob battle cleared, continuing explore chapter...
+[21:15:54] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9916, (31.32 ms)
+[21:15:54] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (40.18 ms)
+[21:15:54] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9916, (30.98 ms)
+[21:15:55] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (38.83 ms)
+[21:15:55] INFO [SingleExplore | 260]: Start fighting..
+[21:16:03] DEBUG [GameControl | 419]: F.: "IMAGE_FINISHED1S3" value: 0.9904, (31.36 ms)
+[21:16:03] INFO [SingleExplore | 303]: Battle End, Victory!
+[21:16:06] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9916, (30.80 ms)
+[21:16:07] INFO [SingleExplore | 341]: Mob battle cleared, continuing explore chapter...
+[21:16:09] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9916, (30.98 ms)
+[21:16:09] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9916, (31.13 ms)
+[21:16:10] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (39.03 ms)
+[21:16:10] INFO [SingleExplore | 260]: Start fighting..
+[21:16:18] DEBUG [GameControl | 419]: F.: "IMAGE_FINISHED1S3" value: 0.9904, (31.54 ms)
+[21:16:18] INFO [SingleExplore | 303]: Battle End, Victory!
+[21:16:21] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9915, (30.75 ms)
+[21:16:22] INFO [SingleExplore | 341]: Mob battle cleared, continuing explore chapter...
+[21:16:23] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9915, (31.08 ms)
+[21:16:23] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (39.26 ms)
+[21:16:23] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9915, (30.92 ms)
+[21:16:23] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.9338, (39.44 ms)
+[21:16:23] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.9338, (39.60 ms)
+[21:16:23] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.9338, (38.88 ms)
+[21:16:23] INFO [SingleExplore | 250]: BOSS Found! Start fighting..
+[21:16:32] DEBUG [GameControl | 419]: F.: "IMAGE_FINISHED1S3" value: 0.9904, (31.59 ms)
+[21:16:32] INFO [SingleExplore | 303]: Battle End, Victory!
+[21:16:34] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.23 ms)
+[21:16:35] INFO [SingleExplore | 321]: Boss defeated! Chapter cleared. Collecting reward pouch (เป๋าปลิว)...
+[21:16:37] INFO [SingleExplore | 336]: Chapter finished! Exiting for next round...
+[21:16:39] INFO [SingleExplore | 104]: Already outside exploration chapter. Skipping ESC.
+[21:16:39] INFO [SingleExplore | 383]: completed 3, remaining 2 round
+[21:16:41] INFO [SingleExplore | 378]: 
+
+==================Starting a new round==================
+[21:16:41] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_LIST_CHAPTER" value: 0.9989, (32.91 ms)
+[21:16:41] INFO [SingleExplore | 188]: Entering last chapter.... 
+[21:16:43] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_NEWSTART" value: 1.0000, (32.17 ms)
+[21:16:43] INFO [SingleExplore | 220]: Enter Explore!
+[21:16:46] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9818, (31.15 ms)
+[21:16:46] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (39.11 ms)
+[21:16:46] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9818, (31.17 ms)
+[21:16:46] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (40.75 ms)
+[21:16:46] INFO [SingleExplore | 260]: Start fighting..
+[21:16:54] DEBUG [GameControl | 419]: F.: "IMAGE_FINISHED1S3" value: 0.9903, (31.22 ms)
+[21:16:54] INFO [SingleExplore | 303]: Battle End, Victory!
+[21:16:58] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9818, (31.16 ms)
+[21:16:59] INFO [SingleExplore | 341]: Mob battle cleared, continuing explore chapter...
+[21:17:00] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9818, (31.15 ms)
+[21:17:00] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9818, (31.08 ms)
+[21:17:01] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (39.05 ms)
+[21:17:01] INFO [SingleExplore | 260]: Start fighting..
+[21:17:10] DEBUG [GameControl | 419]: F.: "IMAGE_FINISHED1S3" value: 0.9904, (31.35 ms)
+[21:17:10] INFO [SingleExplore | 303]: Battle End, Victory!
+[21:17:13] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9790, (30.85 ms)
+[21:17:14] INFO [SingleExplore | 341]: Mob battle cleared, continuing explore chapter...
+[21:17:15] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9790, (30.94 ms)
+[21:17:16] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (38.79 ms)
+[21:17:16] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9790, (31.94 ms)
+[21:17:16] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (39.33 ms)
+[21:17:16] INFO [SingleExplore | 260]: Start fighting..
+[21:17:24] DEBUG [GameControl | 419]: F.: "IMAGE_FINISHED1S3" value: 0.9904, (31.64 ms)
+[21:17:24] INFO [SingleExplore | 303]: Battle End, Victory!
+[21:17:26] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9790, (30.99 ms)
+[21:17:27] INFO [SingleExplore | 341]: Mob battle cleared, continuing explore chapter...
+[21:17:29] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9678, (31.06 ms)
+[21:17:29] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (38.82 ms)
+[21:17:29] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9678, (31.13 ms)
+[21:17:29] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (39.72 ms)
+[21:17:29] INFO [SingleExplore | 260]: Start fighting..
+[21:17:37] DEBUG [GameControl | 419]: F.: "IMAGE_FINISHED1S3" value: 0.9904, (32.53 ms)
+[21:17:37] INFO [SingleExplore | 303]: Battle End, Victory!
+[21:17:41] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9677, (30.80 ms)
+[21:17:42] INFO [SingleExplore | 341]: Mob battle cleared, continuing explore chapter...
+[21:17:43] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9678, (31.12 ms)
+[21:17:43] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9678, (30.81 ms)
+[21:17:44] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (38.98 ms)
+[21:17:44] INFO [SingleExplore | 260]: Start fighting..
+[21:17:53] DEBUG [GameControl | 419]: F.: "IMAGE_FINISHED1S3" value: 0.9904, (31.35 ms)
+[21:17:53] INFO [SingleExplore | 303]: Battle End, Victory!
+[21:17:55] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9801, (31.21 ms)
+[21:17:56] INFO [SingleExplore | 341]: Mob battle cleared, continuing explore chapter...
+[21:17:58] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9801, (31.83 ms)
+[21:17:58] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (40.08 ms)
+[21:17:58] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9801, (31.03 ms)
+[21:17:58] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (39.13 ms)
+[21:17:58] INFO [SingleExplore | 260]: Start fighting..
+[21:18:06] DEBUG [GameControl | 419]: F.: "IMAGE_FINISHED1S3" value: 0.9904, (31.68 ms)
+[21:18:06] INFO [SingleExplore | 303]: Battle End, Victory!
+[21:18:10] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9801, (31.24 ms)
+[21:18:11] INFO [SingleExplore | 341]: Mob battle cleared, continuing explore chapter...
+[21:18:12] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9801, (31.12 ms)
+[21:18:12] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (39.14 ms)
+[21:18:12] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9801, (31.03 ms)
+[21:18:12] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (39.64 ms)
+[21:18:12] INFO [SingleExplore | 260]: Start fighting..
+[21:18:21] DEBUG [GameControl | 419]: F.: "IMAGE_FINISHED1S3" value: 0.9904, (31.66 ms)
+[21:18:21] INFO [SingleExplore | 303]: Battle End, Victory!
+[21:18:23] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9801, (31.25 ms)
+[21:18:24] INFO [SingleExplore | 341]: Mob battle cleared, continuing explore chapter...
+[21:18:25] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9801, (30.83 ms)
+[21:18:26] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9801, (30.95 ms)
+[21:18:27] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9769, (30.87 ms)
+[21:18:28] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9754, (31.27 ms)
+[21:18:29] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9605, (30.81 ms)
+[21:18:30] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9606, (31.06 ms)
+[21:18:31] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9761, (30.80 ms)
+[21:18:32] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9772, (30.94 ms)
+[21:18:34] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9602, (31.19 ms)
+[21:18:34] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9602, (31.24 ms)
+[21:18:36] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9677, (31.13 ms)
+[21:18:36] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9703, (31.12 ms)
+[21:18:38] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9652, (30.86 ms)
+[21:18:38] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9626, (31.27 ms)
+[21:18:40] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9627, (30.97 ms)
+[21:18:40] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9638, (31.14 ms)
+[21:18:42] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9763, (30.99 ms)
+[21:18:42] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9743, (30.98 ms)
+[21:18:44] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9606, (31.57 ms)
+[21:18:44] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9607, (31.13 ms)
+[21:18:46] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9767, (31.01 ms)
+[21:18:46] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9775, (30.98 ms)
+[21:18:48] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9602, (31.22 ms)
+[21:18:48] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9602, (30.96 ms)
+[21:18:50] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9299, (31.33 ms)
+[21:18:50] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9302, (31.10 ms)
+[21:18:52] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9283, (31.23 ms)
+[21:18:52] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9280, (31.04 ms)
+[21:18:54] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9631, (30.78 ms)
+[21:18:54] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9643, (30.98 ms)
+[21:18:56] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9756, (31.11 ms)
+[21:18:56] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9731, (30.85 ms)
+[21:18:58] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9802, (31.16 ms)
+[21:18:58] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9673, (31.22 ms)
+[21:19:00] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9690, (31.22 ms)
+[21:19:00] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9690, (31.24 ms)
+[21:19:02] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9747, (30.81 ms)
+[21:19:02] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9747, (31.22 ms)
+[21:19:04] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9699, (30.95 ms)
+[21:19:04] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9725, (31.19 ms)
+[21:19:06] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9628, (30.92 ms)
+[21:19:06] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9612, (31.01 ms)
+[21:19:08] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9439, (31.23 ms)
+[21:19:08] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9439, (30.93 ms)
+[21:19:10] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9744, (30.87 ms)
+[21:19:10] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9716, (31.37 ms)
+[21:19:12] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9607, (31.28 ms)
+[21:19:12] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9612, (31.61 ms)
+[21:19:14] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9775, (31.12 ms)
+[21:19:14] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9778, (31.11 ms)
+[21:19:17] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9706, (31.34 ms)
+[21:19:17] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9706, (31.12 ms)
+[21:19:19] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9777, (30.82 ms)
+[21:19:19] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9770, (31.12 ms)
+[21:19:21] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9603, (30.97 ms)
+[21:19:21] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9605, (30.88 ms)
+[21:19:23] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9742, (31.84 ms)
+[21:19:23] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9761, (31.43 ms)
+[21:19:25] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9669, (31.07 ms)
+[21:19:25] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9669, (31.07 ms)
+[21:19:27] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9660, (31.28 ms)
+[21:19:27] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9676, (31.04 ms)
+[21:19:29] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9688, (31.25 ms)
+[21:19:29] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9654, (30.99 ms)
+[21:19:31] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9618, (30.90 ms)
+[21:19:31] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9627, (31.05 ms)
+[21:19:33] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9774, (31.27 ms)
+[21:19:33] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9762, (31.06 ms)
+[21:19:35] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9604, (31.16 ms)
+[21:19:35] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9606, (31.22 ms)
+[21:19:37] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9755, (30.98 ms)

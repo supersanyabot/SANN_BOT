@@ -1,0 +1,480 @@
+[21:32:03] DEBUG [runprocess | 158]: HWID: [陰陽師Onmyoji], GameMode: [SingleExplore], Server: [GB], Total Rounds: [5]
+[21:32:03] INFO [GameControl | 139]: Event template loaded (GRAY): 37 templates
+[21:32:03] INFO [GameControl | 139]: Event template loaded (COLOR): 0 templates
+[21:32:05] INFO [SingleExplore | 380]: 
+
+==================Starting a new round==================
+[21:32:06] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_LIST_CHAPTER" value: 0.9989, (32.54 ms)
+[21:32:06] INFO [SingleExplore | 188]: Entering last chapter.... 
+[21:32:07] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_LIST_CHAPTER" value: 0.9989, (33.24 ms)
+[21:32:07] INFO [SingleExplore | 188]: Entering last chapter.... 
+[21:32:09] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_NEWSTART" value: 1.0000, (32.49 ms)
+[21:32:09] INFO [SingleExplore | 220]: Enter Explore!
+[21:32:12] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9916, (31.10 ms)
+[21:32:12] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (43.67 ms)
+[21:32:12] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9916, (31.76 ms)
+[21:32:12] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8810, (44.24 ms)
+[21:32:12] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8810, (44.55 ms)
+[21:32:12] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:32:16] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8144, (45.55 ms)
+[21:32:16] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8314, (45.44 ms)
+[21:32:16] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:32:19] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8502, (44.47 ms)
+[21:32:19] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8431, (44.58 ms)
+[21:32:19] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:32:22] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8245, (45.25 ms)
+[21:32:22] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8245, (44.31 ms)
+[21:32:22] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:32:26] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8636, (44.98 ms)
+[21:32:26] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8645, (43.56 ms)
+[21:32:26] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:32:29] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9916, (30.87 ms)
+[21:32:29] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (43.21 ms)
+[21:32:29] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9916, (31.08 ms)
+[21:32:29] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8808, (44.13 ms)
+[21:32:29] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8808, (43.80 ms)
+[21:32:29] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:32:32] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8128, (44.60 ms)
+[21:32:32] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8166, (44.88 ms)
+[21:32:32] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:32:35] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8431, (43.76 ms)
+[21:32:35] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8488, (43.77 ms)
+[21:32:35] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:32:39] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8245, (44.09 ms)
+[21:32:39] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8245, (44.14 ms)
+[21:32:39] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:32:42] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8509, (44.08 ms)
+[21:32:42] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8411, (44.20 ms)
+[21:32:42] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:32:45] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9916, (30.98 ms)
+[21:32:45] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (44.20 ms)
+[21:32:45] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9916, (31.03 ms)
+[21:32:45] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8810, (44.19 ms)
+[21:32:45] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8808, (44.66 ms)
+[21:32:45] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:32:48] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8128, (44.73 ms)
+[21:32:49] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8097, (43.35 ms)
+[21:32:49] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:32:52] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8483, (43.23 ms)
+[21:32:52] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8431, (44.07 ms)
+[21:32:52] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:32:55] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8245, (44.08 ms)
+[21:32:55] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8245, (44.51 ms)
+[21:32:55] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:32:58] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8645, (44.34 ms)
+[21:32:58] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8591, (43.44 ms)
+[21:32:58] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:33:01] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9915, (31.07 ms)
+[21:33:01] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.9816, (43.49 ms)
+[21:33:02] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9915, (30.74 ms)
+[21:33:02] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.9338, (43.62 ms)
+[21:33:02] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.9338, (43.49 ms)
+[21:33:02] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:33:05] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8127, (43.52 ms)
+[21:33:05] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8097, (44.28 ms)
+[21:33:05] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:33:08] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8468, (45.38 ms)
+[21:33:08] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8431, (44.01 ms)
+[21:33:08] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:33:11] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8245, (43.52 ms)
+[21:33:11] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8245, (43.37 ms)
+[21:33:11] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:33:15] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8394, (44.33 ms)
+[21:33:15] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8394, (44.30 ms)
+[21:33:15] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:33:18] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.18 ms)
+[21:33:18] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8625, (43.18 ms)
+[21:33:18] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.04 ms)
+[21:33:18] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (43.51 ms)
+[21:33:18] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (44.60 ms)
+[21:33:18] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:33:21] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.05 ms)
+[21:33:21] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8615, (44.35 ms)
+[21:33:21] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.96 ms)
+[21:33:21] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (44.50 ms)
+[21:33:21] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (43.53 ms)
+[21:33:21] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:33:24] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.49 ms)
+[21:33:24] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8629, (43.48 ms)
+[21:33:24] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.12 ms)
+[21:33:24] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (43.62 ms)
+[21:33:24] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (43.26 ms)
+[21:33:24] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:33:27] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.71 ms)
+[21:33:27] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8605, (43.31 ms)
+[21:33:27] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.21 ms)
+[21:33:28] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (43.74 ms)
+[21:33:28] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (43.83 ms)
+[21:33:28] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:33:31] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.82 ms)
+[21:33:31] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8632, (43.53 ms)
+[21:33:31] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.96 ms)
+[21:33:31] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (43.72 ms)
+[21:33:31] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (44.00 ms)
+[21:33:31] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:33:34] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.87 ms)
+[21:33:34] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8681, (43.31 ms)
+[21:33:34] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.11 ms)
+[21:33:34] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (44.53 ms)
+[21:33:34] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (43.73 ms)
+[21:33:34] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:33:37] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.24 ms)
+[21:33:37] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8635, (43.13 ms)
+[21:33:37] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.84 ms)
+[21:33:37] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (43.61 ms)
+[21:33:37] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (43.04 ms)
+[21:33:37] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:33:40] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (32.14 ms)
+[21:33:40] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8704, (43.49 ms)
+[21:33:40] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.05 ms)
+[21:33:40] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (43.78 ms)
+[21:33:41] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (44.03 ms)
+[21:33:41] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:33:44] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.86 ms)
+[21:33:44] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8638, (43.78 ms)
+[21:33:44] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.13 ms)
+[21:33:44] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8717, (43.53 ms)
+[21:33:44] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (44.13 ms)
+[21:33:44] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:33:47] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.86 ms)
+[21:33:47] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8704, (43.91 ms)
+[21:33:47] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.77 ms)
+[21:33:47] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (44.33 ms)
+[21:33:47] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (43.49 ms)
+[21:33:47] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:33:50] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.84 ms)
+[21:33:50] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8640, (43.43 ms)
+[21:33:50] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.10 ms)
+[21:33:50] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8713, (43.66 ms)
+[21:33:50] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8715, (43.57 ms)
+[21:33:50] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:33:53] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.83 ms)
+[21:33:53] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8704, (43.00 ms)
+[21:33:53] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.04 ms)
+[21:33:53] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (44.07 ms)
+[21:33:53] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (44.15 ms)
+[21:33:53] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:33:56] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.35 ms)
+[21:33:57] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8642, (44.10 ms)
+[21:33:57] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.10 ms)
+[21:33:57] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8661, (43.78 ms)
+[21:33:57] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8667, (43.64 ms)
+[21:33:57] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:34:00] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.20 ms)
+[21:34:00] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8704, (44.74 ms)
+[21:34:00] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.93 ms)
+[21:34:00] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (43.46 ms)
+[21:34:00] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (44.35 ms)
+[21:34:00] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:34:03] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.49 ms)
+[21:34:03] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8641, (43.56 ms)
+[21:34:03] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.01 ms)
+[21:34:03] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8661, (44.06 ms)
+[21:34:03] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8661, (44.11 ms)
+[21:34:03] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:34:06] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.83 ms)
+[21:34:06] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8704, (43.43 ms)
+[21:34:06] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.02 ms)
+[21:34:06] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (43.16 ms)
+[21:34:06] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (44.32 ms)
+[21:34:06] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:34:09] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.03 ms)
+[21:34:10] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8639, (43.13 ms)
+[21:34:10] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.22 ms)
+[21:34:10] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8704, (43.33 ms)
+[21:34:10] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8694, (43.76 ms)
+[21:34:10] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:34:13] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.82 ms)
+[21:34:13] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8704, (43.88 ms)
+[21:34:13] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.05 ms)
+[21:34:13] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (45.58 ms)
+[21:34:13] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (45.42 ms)
+[21:34:13] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:34:16] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.94 ms)
+[21:34:16] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8638, (43.63 ms)
+[21:34:16] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.29 ms)
+[21:34:16] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8718, (43.99 ms)
+[21:34:16] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8718, (43.68 ms)
+[21:34:16] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:34:19] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.17 ms)
+[21:34:19] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8703, (43.59 ms)
+[21:34:19] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.93 ms)
+[21:34:19] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (43.84 ms)
+[21:34:19] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (44.72 ms)
+[21:34:19] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:34:22] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.18 ms)
+[21:34:23] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8634, (44.57 ms)
+[21:34:23] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.05 ms)
+[21:34:23] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (44.48 ms)
+[21:34:23] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (44.00 ms)
+[21:34:23] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:34:26] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.98 ms)
+[21:34:26] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8672, (42.95 ms)
+[21:34:26] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.82 ms)
+[21:34:26] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (43.76 ms)
+[21:34:26] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (43.42 ms)
+[21:34:26] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:34:29] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.26 ms)
+[21:34:29] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8632, (43.36 ms)
+[21:34:29] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.12 ms)
+[21:34:29] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (44.73 ms)
+[21:34:29] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (43.77 ms)
+[21:34:29] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:34:32] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.76 ms)
+[21:34:32] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8588, (43.69 ms)
+[21:34:32] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.08 ms)
+[21:34:32] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (44.02 ms)
+[21:34:32] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (44.07 ms)
+[21:34:32] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:34:35] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (32.54 ms)
+[21:34:36] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8631, (43.63 ms)
+[21:34:36] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.12 ms)
+[21:34:36] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (43.52 ms)
+[21:34:36] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (44.05 ms)
+[21:34:36] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:34:39] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.98 ms)
+[21:34:39] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8594, (43.47 ms)
+[21:34:39] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.16 ms)
+[21:34:39] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (43.93 ms)
+[21:34:39] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (43.79 ms)
+[21:34:39] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:34:42] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.82 ms)
+[21:34:42] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8630, (43.09 ms)
+[21:34:42] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.95 ms)
+[21:34:42] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (43.20 ms)
+[21:34:42] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (44.13 ms)
+[21:34:42] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:34:45] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.95 ms)
+[21:34:45] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8600, (44.15 ms)
+[21:34:45] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.92 ms)
+[21:34:45] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (43.65 ms)
+[21:34:45] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (44.18 ms)
+[21:34:45] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:34:48] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.64 ms)
+[21:34:49] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8627, (44.18 ms)
+[21:34:49] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.80 ms)
+[21:34:49] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (43.82 ms)
+[21:34:49] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (43.55 ms)
+[21:34:49] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:34:52] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.21 ms)
+[21:34:52] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8604, (44.43 ms)
+[21:34:52] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (32.03 ms)
+[21:34:52] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (44.27 ms)
+[21:34:52] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (43.20 ms)
+[21:34:52] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:34:55] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (32.36 ms)
+[21:34:55] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8627, (43.79 ms)
+[21:34:55] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.95 ms)
+[21:34:55] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (43.53 ms)
+[21:34:55] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (43.71 ms)
+[21:34:55] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:34:58] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.97 ms)
+[21:34:58] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8609, (44.41 ms)
+[21:34:58] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.81 ms)
+[21:34:58] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (48.72 ms)
+[21:34:58] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (46.18 ms)
+[21:34:58] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:35:01] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.30 ms)
+[21:35:02] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8625, (43.36 ms)
+[21:35:02] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.20 ms)
+[21:35:02] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (44.22 ms)
+[21:35:02] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (44.67 ms)
+[21:35:02] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:35:05] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.81 ms)
+[21:35:05] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8617, (43.65 ms)
+[21:35:05] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.07 ms)
+[21:35:05] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (43.99 ms)
+[21:35:05] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (43.70 ms)
+[21:35:05] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:35:08] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.10 ms)
+[21:35:08] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8621, (43.84 ms)
+[21:35:08] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.18 ms)
+[21:35:08] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (44.24 ms)
+[21:35:08] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (44.64 ms)
+[21:35:08] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:35:11] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.90 ms)
+[21:35:11] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8621, (43.59 ms)
+[21:35:11] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.96 ms)
+[21:35:11] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (46.37 ms)
+[21:35:11] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (45.80 ms)
+[21:35:11] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:35:14] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.49 ms)
+[21:35:15] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8619, (44.48 ms)
+[21:35:15] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.39 ms)
+[21:35:15] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (44.37 ms)
+[21:35:15] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (43.46 ms)
+[21:35:15] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:35:18] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.83 ms)
+[21:35:18] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8626, (47.02 ms)
+[21:35:18] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.38 ms)
+[21:35:18] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (43.81 ms)
+[21:35:18] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (45.19 ms)
+[21:35:18] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:35:21] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.20 ms)
+[21:35:21] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8614, (43.95 ms)
+[21:35:21] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.25 ms)
+[21:35:21] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (43.99 ms)
+[21:35:21] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (44.78 ms)
+[21:35:21] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:35:24] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.68 ms)
+[21:35:24] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8629, (46.92 ms)
+[21:35:24] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.39 ms)
+[21:35:24] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (48.65 ms)
+[21:35:24] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (44.47 ms)
+[21:35:24] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:35:27] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.50 ms)
+[21:35:27] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8605, (43.79 ms)
+[21:35:27] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.09 ms)
+[21:35:28] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (44.01 ms)
+[21:35:28] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (44.02 ms)
+[21:35:28] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:35:31] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (32.15 ms)
+[21:35:31] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8631, (43.16 ms)
+[21:35:31] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.88 ms)
+[21:35:31] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (43.57 ms)
+[21:35:31] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (44.06 ms)
+[21:35:31] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:35:34] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.03 ms)
+[21:35:34] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8690, (43.36 ms)
+[21:35:34] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.97 ms)
+[21:35:34] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (43.84 ms)
+[21:35:34] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (44.14 ms)
+[21:35:34] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:35:37] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.24 ms)
+[21:35:37] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8636, (43.84 ms)
+[21:35:37] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.96 ms)
+[21:35:37] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (45.03 ms)
+[21:35:37] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (43.89 ms)
+[21:35:37] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:35:40] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.15 ms)
+[21:35:40] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8704, (43.79 ms)
+[21:35:40] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.08 ms)
+[21:35:40] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (43.66 ms)
+[21:35:41] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (43.52 ms)
+[21:35:41] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:35:43] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.07 ms)
+[21:35:44] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8638, (43.97 ms)
+[21:35:44] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.94 ms)
+[21:35:44] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8717, (44.06 ms)
+[21:35:44] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8717, (43.83 ms)
+[21:35:44] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:35:47] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.19 ms)
+[21:35:47] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8704, (43.19 ms)
+[21:35:47] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.12 ms)
+[21:35:47] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (43.96 ms)
+[21:35:47] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (43.81 ms)
+[21:35:47] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:35:50] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.87 ms)
+[21:35:50] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8641, (44.34 ms)
+[21:35:50] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.14 ms)
+[21:35:50] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8701, (44.56 ms)
+[21:35:50] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8710, (44.97 ms)
+[21:35:50] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:35:53] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.13 ms)
+[21:35:53] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8704, (42.70 ms)
+[21:35:53] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.37 ms)
+[21:35:53] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (44.55 ms)
+[21:35:53] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (45.16 ms)
+[21:35:53] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:35:56] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.35 ms)
+[21:35:56] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8641, (43.21 ms)
+[21:35:57] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.96 ms)
+[21:35:57] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8661, (44.13 ms)
+[21:35:57] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8661, (43.90 ms)
+[21:35:57] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:36:00] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.07 ms)
+[21:36:00] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8704, (44.70 ms)
+[21:36:00] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.02 ms)
+[21:36:00] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (43.93 ms)
+[21:36:00] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (43.81 ms)
+[21:36:00] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:36:03] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.19 ms)
+[21:36:03] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8640, (43.70 ms)
+[21:36:03] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.87 ms)
+[21:36:03] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8675, (43.86 ms)
+[21:36:03] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8661, (43.28 ms)
+[21:36:03] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:36:06] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.22 ms)
+[21:36:06] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8704, (42.99 ms)
+[21:36:06] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.01 ms)
+[21:36:06] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (44.55 ms)
+[21:36:06] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (43.22 ms)
+[21:36:06] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:36:09] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.02 ms)
+[21:36:09] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8639, (43.51 ms)
+[21:36:10] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.96 ms)
+[21:36:10] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8717, (44.31 ms)
+[21:36:10] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8710, (44.13 ms)
+[21:36:10] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:36:13] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.26 ms)
+[21:36:13] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8704, (43.64 ms)
+[21:36:13] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.24 ms)
+[21:36:13] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (46.03 ms)
+[21:36:13] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (51.74 ms)
+[21:36:13] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:36:16] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.12 ms)
+[21:36:16] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8636, (44.36 ms)
+[21:36:16] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.95 ms)
+[21:36:16] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (44.10 ms)
+[21:36:16] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (43.35 ms)
+[21:36:16] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:36:19] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.15 ms)
+[21:36:19] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8689, (44.41 ms)
+[21:36:19] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.00 ms)
+[21:36:19] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (43.42 ms)
+[21:36:19] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (43.17 ms)
+[21:36:19] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:36:22] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.12 ms)
+[21:36:22] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8633, (43.58 ms)
+[21:36:22] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.07 ms)
+[21:36:22] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (43.30 ms)
+[21:36:23] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (44.51 ms)
+[21:36:23] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:36:25] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.01 ms)
+[21:36:26] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8588, (43.36 ms)
+[21:36:26] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.19 ms)
+[21:36:26] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (43.48 ms)
+[21:36:26] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (44.08 ms)
+[21:36:26] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:36:29] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.14 ms)
+[21:36:29] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8632, (44.06 ms)
+[21:36:29] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (32.16 ms)
+[21:36:29] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (44.09 ms)
+[21:36:29] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (43.61 ms)
+[21:36:29] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:36:32] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.14 ms)
+[21:36:32] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8593, (44.23 ms)
+[21:36:32] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.03 ms)
+[21:36:32] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (45.42 ms)
+[21:36:32] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (45.75 ms)
+[21:36:32] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:36:35] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.10 ms)
+[21:36:35] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8630, (43.27 ms)
+[21:36:35] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.10 ms)
+[21:36:35] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (43.53 ms)
+[21:36:36] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (43.91 ms)
+[21:36:36] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:36:38] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.05 ms)
+[21:36:39] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8599, (43.79 ms)
+[21:36:39] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.11 ms)
+[21:36:39] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (44.51 ms)
+[21:36:39] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (43.90 ms)
+[21:36:39] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:36:42] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.93 ms)
+[21:36:42] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8627, (43.52 ms)
+[21:36:42] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.78 ms)
+[21:36:42] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (44.04 ms)
+[21:36:42] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (43.87 ms)
+[21:36:42] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:36:45] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.97 ms)
+[21:36:45] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8604, (43.36 ms)
+[21:36:45] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (30.94 ms)
+[21:36:45] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (44.08 ms)
+[21:36:45] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (44.50 ms)
+[21:36:45] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
+[21:36:48] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.13 ms)
+[21:36:48] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT" value: 0.8627, (43.71 ms)
+[21:36:48] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_CHERRY_CAKE" value: 0.9890, (31.22 ms)
+[21:36:48] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS" value: 0.8719, (44.01 ms)
+[21:36:48] DEBUG [GameControl | 419]: F.: "IMAGE_STORY_FIGHT_BOSS_CN" value: 0.8719, (43.24 ms)
+[21:36:48] INFO [SingleExplore | 252]: BOSS Found! Start fighting..
