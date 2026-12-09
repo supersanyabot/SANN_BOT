@@ -429,12 +429,14 @@ class GameControl:
                 time.sleep(0.1)
                 return
             self._last_corner_click = now
+            logging.debug("Click (%d, %d)", pos_rand[0], pos_rand[1])
             lParam = win32api.MAKELONG(pos_rand[0], pos_rand[1])
             win32gui.SendMessage(self.hwnd, win32con.WM_LBUTTONDOWN, 0, lParam)
             time.sleep(random.randint(25, 50) / 1000.0)
             win32gui.SendMessage(self.hwnd, win32con.WM_LBUTTONUP, 0, lParam)
             return
 
+        logging.debug("Click (%d, %d)", pos_rand[0], pos_rand[1])
         lParam = win32api.MAKELONG(pos_rand[0], pos_rand[1])
         win32gui.SendMessage(self.hwnd, win32con.WM_LBUTTONDOWN, 0, lParam)
         time.sleep(random.randint(20, 80) / 1000.0)

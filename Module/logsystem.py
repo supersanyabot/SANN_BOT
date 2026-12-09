@@ -68,10 +68,10 @@ class MyLog:
             except FileExistsError:
                 index += 1
 
-        # ---- formatters ----
+        # ---- formatters (with milliseconds for click cadence inspection) ----
         file_fmt = logging.Formatter(
-            '%(asctime)s %(levelname)-3s [%(module)s | %(lineno)d]: %(message)s',
-            datefmt='[%H:%M:%S]'
+            '[%(asctime)s.%(msecs)03d] %(levelname)-3s [%(module)s | %(lineno)d]: %(message)s',
+            datefmt='%H:%M:%S'
         )
 
         class AbbrevFormatter(logging.Formatter):
@@ -81,9 +81,8 @@ class MyLog:
                 return super().format(record)
 
         console_fmt = AbbrevFormatter(
-            # '%(asctime)s %(levelname)-3s [%(abbrev_module)s]: %(message)s',
-            '%(asctime)s %(levelname)-3s : %(message)s',
-            datefmt='[%H:%M:%S]'
+            '[%(asctime)s.%(msecs)03d] %(levelname)-3s : %(message)s',
+            datefmt='%H:%M:%S'
         )
 
         # ---- root logger ----
