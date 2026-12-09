@@ -10,7 +10,7 @@ from Module.loadconfig import config
 _localVariable=threading.local()
 _displayChat=0
 _cAttackRealm=0
-CLICK_FINISH=(35, 510)
+CLICK_FINISH=(1070, 120)
 cantattk=0
 pactst=False
 _firstclick=False

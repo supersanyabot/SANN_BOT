@@ -13,7 +13,7 @@ _cAttackRealm=0
 _scrollcount=0
 _need1scrollup=False
 SCROLL_DOWN=[(910, 520),(910, 265)]
-CLICK_FINISH=(35, 510)
+CLICK_FINISH=(1070, 120)
 START_SOUL_COORDINATE = (1075, 565)
 
 class GuildRealmRaid(threading.Thread):

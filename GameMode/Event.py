@@ -102,13 +102,13 @@ class Event(threading.Thread):
                 continue
 
             # Start Challenge: Check IMAGE_EVENT_START button directly or locked lineup
-            pos_start = self.__gui.find_game_img(self.__gui.templates["IMAGE_EVENT_START"], part=1, pos1=(_displayChat+900, 500), pos2=(_displayChat+1120, 635), threshold=0.88)
-            pos_locked = (self.__gui.find_game_img(self.__gui.templates["IMAGE_EVENT_LOCKED"], part=1, pos1=(_displayChat+505, 560), pos2=(_displayChat+980, 625), threshold=0.84)) or (
-                          self.__gui.find_game_img(self.__gui.templates["IMAGE_EVENT_LOCKED2"], part=1, pos1=(_displayChat+505, 560), pos2=(_displayChat+980, 625)))
+            pos_start = self.__gui.find_game_img(self.__gui.templates["IMAGE_EVENT_START"], part=1, pos1=(_displayChat+900, 480), pos2=(_displayChat+1136, 638), threshold=0.80)
+            pos_locked = (self.__gui.find_game_img(self.__gui.templates["IMAGE_EVENT_LOCKED"], part=1, pos1=(_displayChat+505, 560), pos2=(_displayChat+980, 630), threshold=0.78)) or (
+                          self.__gui.find_game_img(self.__gui.templates["IMAGE_EVENT_LOCKED2"], part=1, pos1=(_displayChat+505, 560), pos2=(_displayChat+980, 630)))
             
             if pos_start != False or pos_locked != False:
                 logging.info('Start Challenge!')
-                click_target = pos_start if pos_start != False else (_displayChat+1009, 529)
+                click_target = pos_start if pos_start != False else (_displayChat+1042, 545)
                 self.__gui.mouse_click_bg(click_target)
                 self.game_utils.reset_idle_count()
                 time.sleep(1.5)
@@ -144,11 +144,11 @@ class Event(threading.Thread):
                         self.game_utils.detectAssistance()
 
                     # Check if already returned to event lobby
-                    if (self.__gui.find_game_img(self.__gui.templates["IMAGE_EVENT_START"], part=1, pos1=(_displayChat+900, 500), pos2=(_displayChat+1120, 635), threshold=0.88)) or (
-                        self.__gui.find_game_img(self.__gui.templates["IMAGE_EVENT_LOCKED"], part=1, pos1=(_displayChat+505, 560), pos2=(_displayChat+980, 625), threshold=0.84)) or (
-                        self.__gui.find_game_img(self.__gui.templates["IMAGE_EVENT_LOCKED2"], part=1, pos1=(_displayChat+505, 560), pos2=(_displayChat+980, 625), threshold=0.84)) or (
-                        self.__gui.find_game_img(self.__gui.templates["IMAGE_EVENT_LOCK"], part=1, pos1=(_displayChat+505, 560), pos2=(_displayChat+980, 625), threshold=0.84)) or (
-                        self.__gui.find_game_img(self.__gui.templates["IMAGE_EVENT_LOCK2"], part=1, pos1=(_displayChat+505, 560), pos2=(_displayChat+980, 625), threshold=0.84)):
+                    if (self.__gui.find_game_img(self.__gui.templates["IMAGE_EVENT_START"], part=1, pos1=(_displayChat+900, 480), pos2=(_displayChat+1136, 638), threshold=0.80)) or (
+                        self.__gui.find_game_img(self.__gui.templates["IMAGE_EVENT_LOCKED"], part=1, pos1=(_displayChat+505, 560), pos2=(_displayChat+980, 630), threshold=0.78)) or (
+                        self.__gui.find_game_img(self.__gui.templates["IMAGE_EVENT_LOCKED2"], part=1, pos1=(_displayChat+505, 560), pos2=(_displayChat+980, 630), threshold=0.78)) or (
+                        self.__gui.find_game_img(self.__gui.templates["IMAGE_EVENT_LOCK"], part=1, pos1=(_displayChat+505, 560), pos2=(_displayChat+980, 630), threshold=0.78)) or (
+                        self.__gui.find_game_img(self.__gui.templates["IMAGE_EVENT_LOCK2"], part=1, pos1=(_displayChat+505, 560), pos2=(_displayChat+980, 630), threshold=0.78)):
                         break
 
                     if (self.__gui.find_game_img(self.__gui.templates["IMAGE_SOULMAX"], part=1, pos1=(_displayChat+361, 207), pos2=(_displayChat+778, 343))) != False:
@@ -156,7 +156,7 @@ class Event(threading.Thread):
                         self.__gui.mouse_click_bg((_displayChat+CLICK_SOULMAX[0], CLICK_SOULMAX[1]))
                         time.sleep(1)
                         continue
-                    self.__gui.mouse_click_bg((_displayChat+35, 540))
+                    self.__gui.mouse_click_bg((_displayChat+1070, 120))
                     time.sleep(0.5)
                     if time.time() - event_loop_start > 30:
                         logging.warning("Event battle end loop timeout (30s) - exiting loop")

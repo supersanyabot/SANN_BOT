@@ -131,7 +131,7 @@ class SingleExplore(threading.Thread):
     def gameModeExplore(self):
         global _isPaused, _displayChat, _cAutoRotation, cantattk
         CLICK_SOULMAX=(649, 389)
-        CLICK_FINISH2=(35, 510)
+        CLICK_FINISH2=(1070, 120)
         SLIDE_STORY_COORDINATE=[(_displayChat+200,200),(_displayChat+1000,200)]
         while True:
             INBATTLE=self.__gui.find_game_img(self.__gui.templates['IMAGE_INBATTLE'],part=1, pos1=(_displayChat+459, 600), pos2=(_displayChat+544, 640))

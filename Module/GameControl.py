@@ -512,7 +512,7 @@ class GameControl:
         if self.client == 0:
             # Check for bottom-left corner idle clicks (e.g. CLICK_FINISH2 = 35, 510)
             # Throttle to avoid flooding Windows message queue and never send WM_MOUSEMOVE
-            is_corner_idle = (pos_rand[0] <= 60 and 480 <= pos_rand[1] <= 540 and pos_end is None)
+            is_corner_idle = ((pos_rand[0] <= 60 and 480 <= pos_rand[1] <= 540) or (pos_rand[0] >= 1000 and pos_rand[1] <= 150)) and pos_end is None
             if is_corner_idle:
                 now = time.time()
                 if hasattr(self, '_last_corner_click') and (now - self._last_corner_click < 0.6):

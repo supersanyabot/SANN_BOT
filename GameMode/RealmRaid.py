@@ -12,7 +12,7 @@ _localVariable=threading.local()
 _displayChat=0
 _cAttackRealm=0
 _is3Realm=False
-CLICK_FINISH2=(35, 510)
+CLICK_FINISH2=(1070, 120)
 START_SOUL_COORDINATE = (1075, 565)
 
 class RealmRaid(threading.Thread):
