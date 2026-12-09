@@ -340,7 +340,7 @@ class Explore(threading.Thread):
                         time.sleep(1)
                         continue
                     self.__gui.mouse_click_bg((_displayChat+CLICK_FINISH2[0], CLICK_FINISH2[1]))
-                    time.sleep(0.01)
+                    time.sleep(0.08)
                 if _isboss:
                     logging.info("Boss defeated! Chapter cleared. Collecting reward pouch (เป๋าปลิว)...")
                     _isboss = False

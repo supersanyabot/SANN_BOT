@@ -20,9 +20,14 @@ try:
     user32.OpenDesktopW.restype = ctypes.c_void_p
     user32.SetThreadDesktop.argtypes = [ctypes.c_void_p]
     user32.SetThreadDesktop.restype = ctypes.c_bool
+    user32.CloseDesktop.argtypes = [ctypes.c_void_p]
+    user32.CloseDesktop.restype = ctypes.c_bool
     hDesk = user32.OpenDesktopW('default', 0, False, 0x1FF)
     if hDesk:
-        user32.SetThreadDesktop(hDesk)
+        try:
+            user32.SetThreadDesktop(hDesk)
+        finally:
+            user32.CloseDesktop(hDesk)
 except Exception:
     pass
 
